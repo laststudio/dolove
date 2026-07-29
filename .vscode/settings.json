@@ -1,0 +1,28 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/sbin/g++",
+    "C_Cpp.default.cppStandard": "c++23",
+    "C_Cpp.default.cStandard": "c23",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.errorSquiggles": "disabled",
+    "clangd.path": "/usr/sbin/clangd",
+    "clangd.arguments": [
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed",
+        "--header-insertion=iwyu",
+        "--function-arg-placeholders=true",
+        "--fallback-style=none"
+    ],
+    "clangd.onConfigChanged": "restart",
+    "editor.suggest.showWords": false,
+    "[cpp]": {
+        "editor.semanticHighlighting.enabled": false
+    },
+    "[c]": {
+        "editor.semanticHighlighting.enabled": false
+    },
+    "code-runner.executorMapByFileExtension": {
+        ".kt": "cd $dir && PATH=/opt/intellij-idea-ultimate-edition/jbr/bin:$PATH /opt/intellij-idea-ultimate-edition/plugins/Kotlin/kotlinc/bin/kotlinc $fileName -include-runtime -d $fileNameWithoutExt.jar && /opt/intellij-idea-ultimate-edition/jbr/bin/java -jar $fileNameWithoutExt.jar"
+    }
+}

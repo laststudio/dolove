@@ -39,7 +39,6 @@ class GirlFriend(
     face: String,
     val btype: String,
     val xlarge:String): Bottles(name, age, height, legLarge, face) {
-
     var baby: Boolean = false
     val otherFace: String = "pretty"
     val otherHeight: Int = 180
@@ -53,7 +52,7 @@ class GirlFriend(
                 baby = true
                 println("宝宝我怀孕了")
             }
-            if(age < 14 || baby || otherFace != "pretty" || otherHeight != 180){
+            if(age < 14 || baby || otherFace != "pretty" || otherHeight <= 180){
                 println("不行")
                 return false
             }
