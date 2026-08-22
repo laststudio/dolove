@@ -1,7 +1,10 @@
 #include <iostream>
 #include <string>
 
+// 讽刺代码,别较真
 
+
+// 杯子类,飞机杯
 class Bottles{
 public:
     std::string name;
@@ -38,6 +41,7 @@ public:
     
 };
 
+// 女朋友类,继承杯子
 class GirlFriend: public Bottles{
 public:
     std::string bType;
@@ -67,6 +71,7 @@ public:
                         baby = true;
                         std::cout<<"宝宝我怀孕了"<<std::endl;
                     }
+                    //没满14不让,14-18是性同意年龄,但是讽刺呗
                     if(age < 14 || baby || otherFace != "pretty" || otherHeight < 180){
                         std::cout<<"不行"<<std::endl;
                         return false;
@@ -136,6 +141,7 @@ public:
                         HIV = true;
                         std::cout<<"宝宝我得艾滋了"<<std::endl;
                     }
+                    // 男的没有强奸
                     if(age < 14 || HIV || otherFace != "pretty" || otherHeight < 180){
                         if(otherMoney >= 5000){
                             std::cout<<"2000一次"<<std::endl;

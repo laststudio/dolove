@@ -1,6 +1,7 @@
 import random
 
-class Bottle:
+# 讽刺罢了,别较真
+class Bottle:   # 杯子类,飞机杯
     def __init__(self, name, age, height, leg_large, face):
             self.name = name
             self.age = age
@@ -16,7 +17,7 @@ class Bottle:
                 print("可以呀宝宝")
                 return True
 
-class GirlFriend(Bottle):
+class GirlFriend(Bottle):    # 女朋友类,继承杯子
     def __init__(self, name, age, height, leg_large, face, btype, xlarge):
         super().__init__(name, age, height, leg_large, face)
         self.btype = btype
@@ -31,7 +32,8 @@ class GirlFriend(Bottle):
             if isNeiShe:
                 self.baby = True
                 print("宝宝我怀孕了")
-            if self.age < 14 or self.baby == True or self.otherFace != "pretty" or self.otherHeight < 180:
+                # 条件苛刻,不满14禁止,14-18符合部分国家的性同意年龄,保持讽刺
+            if self.age < 14 or self.baby == True or self.otherFace != "pretty" or self.otherHeight < 180:  
                 print("不行")
                 return False
             else:
@@ -46,7 +48,7 @@ class GirlFriend(Bottle):
         return [self.name, self.age, self.height, self.leg_large, self.face, self.btype, self.xlarge]
     
 
-class ManFriend(Bottle):
+class ManFriend(Bottle):    # 小男娘类,继承杯子
     def __init__(self, name, age, height, leg_large, face, loose:str):
         super().__init__(name, age, height, leg_large, face)
         self.loose = loose
@@ -63,7 +65,8 @@ class ManFriend(Bottle):
                 print("我得艾滋了")
             if  self.HIV == True :
                 print("不行")
-            elif self.age < 14 or self.otherFace != "pretty" or self.otherHeight < 180:
+                # 这是男的,不存在强奸罪
+            elif self.age < 14 or self.otherFace != "pretty" or self.otherHeight < 180: 
                 if self.otherMoney >= 5000:
                     print("2000一次")
                     return True

@@ -1,7 +1,10 @@
 import kotlin.random.Random
 
+// 一个讽刺代码
 
-open class Bottles(
+
+// 杯子类,飞机杯
+open class Bottles(       
     val name: String,
     val age: Int,
     val height: Int,
@@ -31,6 +34,7 @@ open class Bottles(
     }
 }
 
+// 女朋友类,继承杯子
 class GirlFriend(
     name: String,
     age: Int,
@@ -52,6 +56,7 @@ class GirlFriend(
                 baby = true
                 println("宝宝我怀孕了")
             }
+            // 没有满14拒绝,但是14-18是性同意年龄
             if(age < 14 || baby || otherFace != "pretty" || otherHeight <= 180){
                 println("不行")
                 return false
@@ -115,6 +120,7 @@ fun girlFriend(){
     }
 }
 
+// 小男娘类,继承杯子
 class ManFriend(
     name: String,
     age: Int,
@@ -140,6 +146,7 @@ class ManFriend(
                 println("不行")
                 return false
             }
+            // 男的没有强奸罪说法
             else if(age < 14 || otherFace != "pretty" || otherHeight <= 180){
                 if(otherMoney >= 5000){
                     println("2000一次")
